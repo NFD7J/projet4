@@ -33,7 +33,7 @@ $elements = $prepare->fetchALL(PDO::FETCH_ASSOC);
                 <?php endforeach; ?>
                 <td class="text-end">
                     <a href="index.php?page=modifier_<?php echo $selection ?>&id=<?php if($selection=="fournisseurs"){ echo $element["id"];}else{ echo $element["#"];} ?>" class="btn btn-primary"><i class="fa-solid fa-pencil"></i></a>
-                    <a href="index.php?page=supprimer_<?php echo $selection ?>&id=<?php if($selection=="fournisseurs"){ echo $element["id"];}else{ echo $element["#"];} ?>" class="btn btn-danger"><i class="fa-solid fa-trash-can"></i></a>
+                    <a href="index.php?traitement=supprimer_<?php echo $selection ?>&id=<?php if($selection=="fournisseurs"){ echo $element["id"];}else{ echo $element["#"];} ?>" class="btn btn-danger"><i class="fa-solid fa-trash-can"></i></a>
                 </td>
             </tr>
             <?php endforeach; ?>

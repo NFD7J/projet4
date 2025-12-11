@@ -4,7 +4,7 @@ if(isset($_GET["selection"]) && $_GET["selection"]=="fournisseurs"){
     $sql = "SELECT * FROM $selection";
 }else{
     $selection = "produits";
-    $sql = "SELECT p.id as '#',p.reference,p.nom,p.quantité,p.commentaire,f.societe as fournisseur FROM produits p JOIN fournisseurs f ON p.id_fournisseurs=f.id";
+    $sql = "SELECT p.id as '#',p.reference,p.nom,p.quantite,p.commentaire,f.societe as fournisseur FROM produits p JOIN fournisseurs f ON p.id_fournisseurs=f.id";
 }
 $prepare = $pdo->prepare($sql);
 $prepare->execute();
@@ -32,8 +32,8 @@ $elements = $prepare->fetchALL(PDO::FETCH_ASSOC);
                     <td><?php echo $valeur ?></td>
                 <?php endforeach; ?>
                 <td class="text-end">
-                    <button class="btn btn-primary btn-sm"><i class="fa-solid fa-pencil"></i></button>
-                    <button class="btn btn-danger btn-sm"><i class="fa-solid fa-trash-can"></i></button>
+                    <a href="index.php?page=modifier_<?php echo $selection ?>&id=<?php if($selection=="fournisseurs"){ echo $element["id"];}else{ echo $element["#"];} ?>" class="btn btn-primary"><i class="fa-solid fa-pencil"></i></a>
+                    <a href="index.php?page=supprimer_<?php echo $selection ?>&id=<?php if($selection=="fournisseurs"){ echo $element["id"];}else{ echo $element["#"];} ?>" class="btn btn-danger"><i class="fa-solid fa-trash-can"></i></a>
                 </td>
             </tr>
             <?php endforeach; ?>

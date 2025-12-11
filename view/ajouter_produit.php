@@ -39,7 +39,7 @@ $fournisseurs = $prepare->fetchALL(PDO::FETCH_ASSOC);
       <select class="form-select" id="fournisseur" name="fournisseur" required>
         <option value="" selected disabled>Choisissez un fournisseur</option>
         <?php foreach($fournisseurs as $fournisseur): ?>
-          <option value="<?php echo $fournisseur["id"] ?>"><?php echo $fournisseur ?></option>
+          <option value="<?php echo $fournisseur["id"] ?>"><?php echo $fournisseur["societe"] ?></option>
         <?php endforeach; ?>
       </select>
     </div>

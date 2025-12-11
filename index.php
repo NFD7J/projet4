@@ -8,6 +8,9 @@ if(isset($_GET["page"])){
 }else{
     require("view/accueil.php");
 }
+if(isset($_GET["traitement"])){
+    require("pages/".$_GET["traitement"].".php");
+}
 
 require_once("view/footer.php");
 ?>

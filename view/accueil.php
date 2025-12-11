@@ -11,27 +11,7 @@ $prepare->execute();
 $elements = $prepare->fetchALL(PDO::FETCH_ASSOC);
 ?>
 <div class="container mt-5" style="min-height: 50vh;">
-
-    <span class="dropdown">
-        <a class="dropdown-toggle text-primary" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Produits
-        </a>
-        <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Lister</a></li>
-            <li><a class="dropdown-item" href="#">ajouter</a></li>
-        </ul>
-    </span>
-
-    <span class="dropdown ms-4">
-        <a class="dropdown-toggle text-primary" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Fournisseurs
-        </a>
-        <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Lister</a></li>
-            <li><a class="dropdown-item" href="#">ajouter</a></li>
-        </ul>
-    </span>
-
+    <?php require("view/lien.php")?>
     <table class="table table-striped table-bordered mt-3">
         <thead>
 
@@ -60,5 +40,4 @@ $elements = $prepare->fetchALL(PDO::FETCH_ASSOC);
 
         </tbody>
     </table>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </div>

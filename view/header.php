@@ -10,6 +10,7 @@
     <title>fournisseurs produits</title>
 </head>
 <body class="d-flex justify-content-between flex-column min-vh-100">
-    <header class="bg-dark py-4 text-center">
+    <header class="bg-dark py-4 text-center mb-5">
         <img src="https://www.php.net/images/logos/php-logo.svg" alt="Logo PHP" class="img-fluid" style="max-width: 250px;">
     </header>
+    
